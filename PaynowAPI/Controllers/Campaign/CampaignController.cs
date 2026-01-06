@@ -37,7 +37,7 @@ namespace PaynowAPI.Controllers.Email
         private readonly IOptions<ConfigKeys> _configKeys;
         private string applicationBaseUrl = "https://uat.anlook.com";
         // private string applicationBaseUrl = "https://payin.shreedevs.com";
-        // private string applicationBaseUrl = "https://api.anlook.com";
+        // private string applicationBaseUrl = "https://api.prmoto.com";
 
 
         public UtilFunction utilFunction = new UtilFunction();

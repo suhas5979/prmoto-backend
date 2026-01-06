@@ -600,7 +600,7 @@ namespace PaynowAPI.Controllers.Email
 
                                 if(provider == "RAZORPAY")
                                 {
-                                    var requestUrl = "https://payin.remittpe.com/api/Intent/v2/generateIntent";
+                                    var requestUrl = "https://payin.prmoto.com/api/Intent/v2/generateIntent";
                                     var apiRequest = new PayinLinkGenerateRequest
                                     {
                                         amount = orderAmount,
@@ -863,7 +863,7 @@ namespace PaynowAPI.Controllers.Email
                                 var refId = paramArr2[0];
                                 var provider = paramArr2[1];
                                 // var gatewayID = paramArr2[2];
-                                var requestUrl = "https://payin.remittpe.com/api/Intent/v2/generateIntent";
+                                var requestUrl = "https://payin.prmoto.com/api/Intent/v2/generateIntent";
                                 var apiRequest = new PayinLinkGenerateRequest
                                 {
                                     amount = orderAmount,
@@ -1139,7 +1139,7 @@ namespace PaynowAPI.Controllers.Email
                                 var refId = paramArr2[0];
                                 var provider = paramArr2[1];
                                 // var gatewayID = paramArr2[2];
-                                var requestUrl = "https://payin.remittpe.com/api/Intent/v2/generateIntent";
+                                var requestUrl = "https://payin.prmoto.com/api/Intent/v2/generateIntent";
                                 var apiRequest = new PayinLinkGenerateRequest
                                 {
                                     amount = orderAmount,

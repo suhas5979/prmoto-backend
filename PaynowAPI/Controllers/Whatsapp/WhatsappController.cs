@@ -47,7 +47,7 @@ namespace PaynowAPI.Controllers.Email
 
         // private string applicationBaseUrl = "https://uat.anlook.com";
         // private string applicationBaseUrl = "https://payin.shreedevs.com";
-        private string applicationBaseUrl = "https://api.anlook.com";
+        private string applicationBaseUrl = "https://api.prmoto.com";
 
         public UtilFunction utilFunction = new UtilFunction();
         public WhatsappController(IWhatsapp NotificationServices, IOrder OrderServices, WebSocketManager webSocketManager, IHttpContextAccessor accessor, IOptions<ConfigKeys> configKeys)
@@ -4746,7 +4746,7 @@ namespace PaynowAPI.Controllers.Email
                                 CommonFunction.WriteLog(this._configKeys.Value.LogLocation, controllerName, " WEBHOOK PAYMENT LINK REQUEST " + " User ID: " + userId + " " + System.DateTime.Now.ToString() + " IP: " + IpAddress + "  <................>\r\n" + JsonConvert.SerializeObject(payment));
 
                                 // UtilFunction utilFunction2 = new UtilFunction();
-                                string paymentApiResponse = new UtilFunction().PostMethod2("https://api.anlook.com/api/Order/generatePaymentIntent", "YW5sb29rQGdtYWlsLmNvbTpBbmxvb2tAMTIzNDU=", JsonConvert.SerializeObject(payment));
+                                string paymentApiResponse = new UtilFunction().PostMethod2("https://api.prmoto.com/api/Order/generatePaymentIntent", "YW5sb29rQGdtYWlsLmNvbTpBbmxvb2tAMTIzNDU=", JsonConvert.SerializeObject(payment));
                                 CommonFunction.WriteLog(this._configKeys.Value.LogLocation, controllerName, " WEBHOOK PAYMENT LINK RESPONSE " + " User ID: " + userId + " " + System.DateTime.Now.ToString() + " IP: " + IpAddress + "  <................>\r\n" + JsonConvert.SerializeObject(paymentApiResponse));
 
                                 // Doordash
@@ -7456,7 +7456,7 @@ namespace PaynowAPI.Controllers.Email
                                 CommonFunction.WriteLog(this._configKeys.Value.LogLocation, controllerName, " WEBHOOK PAYMENT LINK REQUEST " + " User ID: " + userId + " " + System.DateTime.Now.ToString() + " IP: " + IpAddress + "  <................>\r\n" + JsonConvert.SerializeObject(payment));
 
                                 // UtilFunction utilFunction2 = new UtilFunction();
-                                string paymentApiResponse = new UtilFunction().PostMethod2("https://api.anlook.com/api/Order/generatePaymentIntent", "YW5sb29rQGdtYWlsLmNvbTpBbmxvb2tAMTIzNDU=", JsonConvert.SerializeObject(payment));
+                                string paymentApiResponse = new UtilFunction().PostMethod2("https://api.prmoto.com/api/Order/generatePaymentIntent", "YW5sb29rQGdtYWlsLmNvbTpBbmxvb2tAMTIzNDU=", JsonConvert.SerializeObject(payment));
                                 CommonFunction.WriteLog(this._configKeys.Value.LogLocation, controllerName, " WEBHOOK PAYMENT LINK RESPONSE " + " User ID: " + userId + " " + System.DateTime.Now.ToString() + " IP: " + IpAddress + "  <................>\r\n" + JsonConvert.SerializeObject(paymentApiResponse));
 
                                 // Doordash
@@ -9205,7 +9205,7 @@ namespace PaynowAPI.Controllers.Email
                                     // UtilFunction utilFunction2 = new UtilFunction();
 
                                     // Doordash
-                                    string paymentApiResponse = new UtilFunction().PostMethod2("https://api.anlook.com/api/Order/generatePaymentIntent", "YW5sb29rQGdtYWlsLmNvbTpBbmxvb2tAMTIzNDU=", JsonConvert.SerializeObject(payment));
+                                    string paymentApiResponse = new UtilFunction().PostMethod2("https://api.prmoto.com/api/Order/generatePaymentIntent", "YW5sb29rQGdtYWlsLmNvbTpBbmxvb2tAMTIzNDU=", JsonConvert.SerializeObject(payment));
                                     CommonFunction.WriteLog(this._configKeys.Value.LogLocation, controllerName, " WEBHOOK PAYMENT LINK RESPONSE " + " User ID: " + userId + " " + System.DateTime.Now.ToString() + " IP: " + IpAddress + "  <................>\r\n" + JsonConvert.SerializeObject(paymentApiResponse));
 
                                     // 
@@ -9243,7 +9243,7 @@ namespace PaynowAPI.Controllers.Email
                                 CommonFunction.WriteLog(this._configKeys.Value.LogLocation, controllerName, " WEBHOOK PAYMENT LINK REQUEST " + " User ID: " + userId + " " + System.DateTime.Now.ToString() + " IP: " + IpAddress + "  <................>\r\n" + JsonConvert.SerializeObject(payment));
 
                                 UtilFunction utilFunction2 = new UtilFunction();
-                                string paymentApiResponse = utilFunction2.PostMethod2("https://api.anlook.com/api/Order/generatePaymentIntent", "YW5sb29rQGdtYWlsLmNvbTpBbmxvb2tAMTIzNDU=", JsonConvert.SerializeObject(payment));
+                                string paymentApiResponse = utilFunction2.PostMethod2("https://api.prmoto.com/api/Order/generatePaymentIntent", "YW5sb29rQGdtYWlsLmNvbTpBbmxvb2tAMTIzNDU=", JsonConvert.SerializeObject(payment));
                                 CommonFunction.WriteLog(this._configKeys.Value.LogLocation, controllerName, " WEBHOOK PAYMENT LINK RESPONSE " + " User ID: " + userId + " " + System.DateTime.Now.ToString() + " IP: " + IpAddress + "  <................>\r\n" + JsonConvert.SerializeObject(paymentApiResponse));
 
 
@@ -9488,7 +9488,7 @@ namespace PaynowAPI.Controllers.Email
                                 CommonFunction.WriteLog(this._configKeys.Value.LogLocation, controllerName, " WEBHOOK PAYMENT LINK REQUEST " + " User ID: " + userId + " " + System.DateTime.Now.ToString() + " IP: " + IpAddress + "  <................>\r\n" + JsonConvert.SerializeObject(payment));
 
                                 // UtilFunction utilFunction2 = new UtilFunction();
-                                string paymentApiResponse = new UtilFunction().PostMethod2("https://api.anlook.com/api/Order/generatePaymentIntent", "YW5sb29rQGdtYWlsLmNvbTpBbmxvb2tAMTIzNDU=", JsonConvert.SerializeObject(payment));
+                                string paymentApiResponse = new UtilFunction().PostMethod2("https://api.prmoto.com/api/Order/generatePaymentIntent", "YW5sb29rQGdtYWlsLmNvbTpBbmxvb2tAMTIzNDU=", JsonConvert.SerializeObject(payment));
                                 CommonFunction.WriteLog(this._configKeys.Value.LogLocation, controllerName, " WEBHOOK PAYMENT LINK RESPONSE " + " User ID: " + userId + " " + System.DateTime.Now.ToString() + " IP: " + IpAddress + "  <................>\r\n" + JsonConvert.SerializeObject(paymentApiResponse));
 
                                 // Doordash
@@ -9592,7 +9592,7 @@ namespace PaynowAPI.Controllers.Email
                                 CommonFunction.WriteLog(this._configKeys.Value.LogLocation, controllerName, " WEBHOOK PAYMENT LINK REQUEST " + " User ID: " + userId + " " + System.DateTime.Now.ToString() + " IP: " + IpAddress + "  <................>\r\n" + JsonConvert.SerializeObject(payment));
 
                                 // UtilFunction utilFunction2 = new UtilFunction();
-                                string paymentApiResponse = utilFunction.PostMethod2("https://api.anlook.com/api/Order/generatePaymentIntent", "YW5sb29rQGdtYWlsLmNvbTpBbmxvb2tAMTIzNDU=", JsonConvert.SerializeObject(payment));
+                                string paymentApiResponse = utilFunction.PostMethod2("https://api.prmoto.com/api/Order/generatePaymentIntent", "YW5sb29rQGdtYWlsLmNvbTpBbmxvb2tAMTIzNDU=", JsonConvert.SerializeObject(payment));
                                 CommonFunction.WriteLog(this._configKeys.Value.LogLocation, controllerName, " WEBHOOK PAYMENT LINK RESPONSE " + " User ID: " + userId + " " + System.DateTime.Now.ToString() + " IP: " + IpAddress + "  <................>\r\n" + JsonConvert.SerializeObject(paymentApiResponse));
 
                                 // Doordash
@@ -9731,7 +9731,7 @@ namespace PaynowAPI.Controllers.Email
                                 CommonFunction.WriteLog(this._configKeys.Value.LogLocation, controllerName, " WEBHOOK PAYMENT LINK REQUEST " + " User ID: " + userId + " " + System.DateTime.Now.ToString() + " IP: " + IpAddress + "  <................>\r\n" + JsonConvert.SerializeObject(payment));
 
                                 // UtilFunction utilFunction2 = new UtilFunction();
-                                string paymentApiResponse = utilFunction.PostMethod2("https://api.anlook.com/api/Order/generatePaymentIntent", "YW5sb29rQGdtYWlsLmNvbTpBbmxvb2tAMTIzNDU=", JsonConvert.SerializeObject(payment));
+                                string paymentApiResponse = utilFunction.PostMethod2("https://api.prmoto.com/api/Order/generatePaymentIntent", "YW5sb29rQGdtYWlsLmNvbTpBbmxvb2tAMTIzNDU=", JsonConvert.SerializeObject(payment));
                                 CommonFunction.WriteLog(this._configKeys.Value.LogLocation, controllerName, " WEBHOOK PAYMENT LINK RESPONSE " + " User ID: " + userId + " " + System.DateTime.Now.ToString() + " IP: " + IpAddress + "  <................>\r\n" + JsonConvert.SerializeObject(paymentApiResponse));
 
 
@@ -9793,7 +9793,7 @@ namespace PaynowAPI.Controllers.Email
                                 CommonFunction.WriteLog(this._configKeys.Value.LogLocation, controllerName, " WEBHOOK PAYMENT LINK REQUEST " + " User ID: " + userId + " " + System.DateTime.Now.ToString() + " IP: " + IpAddress + "  <................>\r\n" + JsonConvert.SerializeObject(payment));
 
                                 // UtilFunction utilFunction2 = new UtilFunction();
-                                string paymentApiResponse = utilFunction.PostMethod2("https://api.anlook.com/api/Order/generatePaymentIntent", "YW5sb29rQGdtYWlsLmNvbTpBbmxvb2tAMTIzNDU=", JsonConvert.SerializeObject(payment));
+                                string paymentApiResponse = utilFunction.PostMethod2("https://api.prmoto.com/api/Order/generatePaymentIntent", "YW5sb29rQGdtYWlsLmNvbTpBbmxvb2tAMTIzNDU=", JsonConvert.SerializeObject(payment));
                                 CommonFunction.WriteLog(this._configKeys.Value.LogLocation, controllerName, " WEBHOOK PAYMENT LINK RESPONSE " + " User ID: " + userId + " " + System.DateTime.Now.ToString() + " IP: " + IpAddress + "  <................>\r\n" + JsonConvert.SerializeObject(paymentApiResponse));
 
 
@@ -10007,7 +10007,7 @@ namespace PaynowAPI.Controllers.Email
                                 CommonFunction.WriteLog(this._configKeys.Value.LogLocation, controllerName, " WEBHOOK PAYMENT LINK REQUEST " + " User ID: " + userId + " " + System.DateTime.Now.ToString() + " IP: " + IpAddress + "  <................>\r\n" + JsonConvert.SerializeObject(payment));
 
                                 UtilFunction utilFunction3 = new UtilFunction();
-                                string paymentApiResponse = utilFunction3.PostMethod2("https://api.anlook.com/api/Order/generatePaymentIntent", "YW5sb29rQGdtYWlsLmNvbTpBbmxvb2tAMTIzNDU=", JsonConvert.SerializeObject(payment));
+                                string paymentApiResponse = utilFunction3.PostMethod2("https://api.prmoto.com/api/Order/generatePaymentIntent", "YW5sb29rQGdtYWlsLmNvbTpBbmxvb2tAMTIzNDU=", JsonConvert.SerializeObject(payment));
 
                                 CommonFunction.WriteLog(this._configKeys.Value.LogLocation, controllerName, " WEBHOOK PAYMENT LINK RESPONSE " + " User ID: " + userId + " " + System.DateTime.Now.ToString() + " IP: " + IpAddress + "  <................>\r\n" + JsonConvert.SerializeObject(paymentApiResponse));
 
@@ -10907,7 +10907,7 @@ namespace PaynowAPI.Controllers.Email
 
                             // REFUND PROCCESS
 
-                            var requestUrl = "https://payin.remittpe.com/api/Intent/payinTransactionRefund";
+                            var requestUrl = "https://payin.prmoto.com/api/Intent/payinTransactionRefund";
 
                             // var payuId = paramArr[3];
 

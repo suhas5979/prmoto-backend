@@ -44,7 +44,7 @@ namespace PaynowAPI.Controllers.Email
 
         // private string applicationBaseUrl = "https://uat.anlook.com";
         // private string applicationBaseUrl = "https://payin.shreedevs.com";
-        private string applicationBaseUrl = "https://api.anlook.com";
+        private string applicationBaseUrl = "https://api.prmoto.com";
 
         public UtilFunction utilFunction = new UtilFunction();
         public OrderController(IOrder UserServices, IWhatsapp WhatsappServices, WebSocketManager webSocketManager, IHttpContextAccessor accessor, IOptions<ConfigKeys> configKeys)
@@ -1253,7 +1253,7 @@ namespace PaynowAPI.Controllers.Email
                                     var refId = paramArr2[0];
                                     var provider = paramArr2[1];
                                     // var gatewayID = paramArr2[2];
-                                    var requestUrl = "https://payin.remittpe.com/api/Intent/generateIntent";
+                                    var requestUrl = "https://payin.prmoto.com/api/Intent/generateIntent";
                                     var apiRequest = new PayinLinkGenerateRequest
                                     {
                                         amount = orderAmount,
@@ -1365,7 +1365,7 @@ namespace PaynowAPI.Controllers.Email
                                     var refId = paramArr2[0];
                                     var provider = paramArr2[1];
                                     // var gatewayID = paramArr2[2];
-                                    var requestUrl = "https://payin.remittpe.com/api/Intent/generateIntent";
+                                    var requestUrl = "https://payin.prmoto.com/api/Intent/generateIntent";
                                     var apiRequest = new PayinLinkGenerateRequest
                                     {
                                         amount = orderAmount,
@@ -2016,7 +2016,7 @@ namespace PaynowAPI.Controllers.Email
                                     var refId = paramArr2[0];
                                     var provider = paramArr2[1];
                                     // var gatewayID = paramArr2[2];
-                                    var requestUrl = "https://payin.remittpe.com/api/Intent/generateIntent";
+                                    var requestUrl = "https://payin.prmoto.com/api/Intent/generateIntent";
                                     var apiRequest = new PayinLinkGenerateRequest
                                     {
                                         amount = orderAmount,
@@ -2133,7 +2133,7 @@ namespace PaynowAPI.Controllers.Email
                                     var refId = paramArr2[0];
                                     var provider = paramArr2[1];
                                     // var gatewayID = paramArr2[2];
-                                    var requestUrl = "https://payin.remittpe.com/api/Intent/generateIntent";
+                                    var requestUrl = "https://payin.prmoto.com/api/Intent/generateIntent";
                                     var apiRequest = new PayinLinkGenerateRequest
                                     {
                                         amount = orderAmount,
@@ -2260,7 +2260,7 @@ namespace PaynowAPI.Controllers.Email
                                     var refId = paramArr2[0];
                                     var provider = paramArr2[1];
                                     // var gatewayID = paramArr2[2];
-                                    var requestUrl = "https://payin.remittpe.com/api/Intent/generateIntent";
+                                    var requestUrl = "https://payin.prmoto.com/api/Intent/generateIntent";
                                     var apiRequest = new PayinLinkGenerateRequest
                                     {
                                         amount = orderAmount,
@@ -2885,7 +2885,7 @@ namespace PaynowAPI.Controllers.Email
                                     var refId = paramArr2[0];
                                     var provider = paramArr2[1];
                                     // var gatewayID = paramArr2[2];
-                                    var requestUrl = "https://payin.remittpe.com/api/Intent/v2/generateIntent";
+                                    var requestUrl = "https://payin.prmoto.com/api/Intent/v2/generateIntent";
                                     var apiRequest = new PayinLinkGenerateRequest
                                     {
                                         amount = orderAmount,
@@ -3581,7 +3581,7 @@ namespace PaynowAPI.Controllers.Email
                                     var refId = paramArr2[0];
                                     var provider = paramArr2[1];
                                     // var gatewayID = paramArr2[2];
-                                    var requestUrl = "https://payin.remittpe.com/api/Intent/generateIntent";
+                                    var requestUrl = "https://payin.prmoto.com/api/Intent/generateIntent";
                                     var apiRequest = new PayinLinkGenerateRequest
                                     {
                                         amount = orderAmount,
@@ -3698,7 +3698,7 @@ namespace PaynowAPI.Controllers.Email
                                     var refId = paramArr2[0];
                                     var provider = paramArr2[1];
                                     // var gatewayID = paramArr2[2];
-                                    var requestUrl = "https://payin.remittpe.com/api/Intent/generateIntent";
+                                    var requestUrl = "https://payin.prmoto.com/api/Intent/generateIntent";
                                     var apiRequest = new PayinLinkGenerateRequest
                                     {
                                         amount = orderAmount,
@@ -3825,7 +3825,7 @@ namespace PaynowAPI.Controllers.Email
                                     var refId = paramArr2[0];
                                     var provider = paramArr2[1];
                                     // var gatewayID = paramArr2[2];
-                                    var requestUrl = "https://payin.remittpe.com/api/Intent/generateIntent";
+                                    var requestUrl = "https://payin.prmoto.com/api/Intent/generateIntent";
                                     var apiRequest = new PayinLinkGenerateRequest
                                     {
                                         amount = orderAmount,
@@ -4450,7 +4450,7 @@ namespace PaynowAPI.Controllers.Email
                                     var refId = paramArr2[0];
                                     var provider = paramArr2[1];
                                     // var gatewayID = paramArr2[2];
-                                    var requestUrl = "https://payin.remittpe.com/api/Intent/v2/generateIntent";
+                                    var requestUrl = "https://payin.prmoto.com/api/Intent/v2/generateIntent";
                                     var apiRequest = new PayinLinkGenerateRequest
                                     {
                                         amount = orderAmount,
