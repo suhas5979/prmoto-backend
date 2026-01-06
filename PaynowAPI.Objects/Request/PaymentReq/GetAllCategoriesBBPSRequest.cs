@@ -1,0 +1,15 @@
+﻿using System;
+using System.Collections.Generic;
+using System.ComponentModel.DataAnnotations;
+using System.Text;
+
+namespace PaynowAPI.Objects.Request.PaymentReq
+{
+    public class GetAllCategoriesBBPSRequest
+    {
+        [Required]
+        public string userid { get; set; }
+        [Required]
+        public string type { get; set; }
+    }
+}

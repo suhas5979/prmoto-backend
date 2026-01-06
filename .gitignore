@@ -1,0 +1,117 @@
+## DotNetCore.gitignore https://github.com/github/gitignore/blob/main/DotNetCore.gitignore [web:63]
+
+# Build Folders
+**/bin/
+**/obj/
+**/packages/
+
+# User-specific files
+**/*.rsuser
+**/*.suo
+**/*.user
+**/*.userosscache
+**/*.sln.docstates
+
+# User-specific files (MonoDevelop/Xamarin Studio)
+*.userprefs
+
+# Mono auto generated files
+mono_crash.*
+
+# Build Results
+[Dd]ebug/
+[Dd]ebugPublic/
+[Rr]elease/
+[Rr]eleases/
+x64/
+x86/
+[Aa][Rr][Mm]/
+[Aa][Rr][Mm]64/
+
+# Visual Studio / Xamarin
+**/packages/
+**/test/*/bin/
+**/test/*/obj/
+**/VSNDoc80Temp/
+**/packages/
+
+# Windows image file caches
+**/Thumbs.db
+**/ehthumbs.db
+**/Desktop.ini
+
+# RIA/Silverlight projects
+**/*.orig.*
+
+# Backup & report files from converting an old project file to a newer
+**/*.backup
+**/*.report.html
+
+# Build Results of an ATL Project
+[Dd]ebug/Projects/
+[Rr]elease/Projects/
+
+# .NET Core
+project.lock.json
+project.fragment.lock.json
+artifacts/
+
+# ASP.NET Scaffolding
+ScaffoldingReadMe.txt
+
+# StyleCop
+StyleCopReport.xml
+
+# Files built by Visual Studio
+**/_UpgradeReport_Files/
+**/*.[Cc]harp[Oo]utput/
+**/*.userprefs
+**/*.csproj.DotSettings.user
+
+# Visual Studio 2015 cache/options directory
+.vs/
+.vscode/
+
+# Visual Studio Code files for those working on multiple tools
+.vscode/*
+!.vscode/settings.json
+!.vscode/tasks.json
+!.vscode/launch.json
+!.vscode/extensions.json
+
+# Entity Framework migrations
+**/migrations/*.cs
+
+# Windows Thurderbird
+**/*.moz-extension-*/
+**/Thunderbird/
+**/Firefox/
+**/Chrome/
+**/Opera/
+
+# macOS
+.DS_Store
+*.swp
+.Apple*
+# Environment variables
+.env
+appsettings*.json  # Keep appsettings.json, ignore user overrides
+
+# Logs
+logs/
+*.log
+
+# Frontend build (if using npm/yarn in wwwroot/lib)
+**/wwwroot/lib/node_modules/
+**/wwwroot/lib/package-lock.json
+**/wwwroot/dist/
+**/wwwroot/build/
+
+# Docker
+Dockerfile.*.user
+.dockerignore
+
+# Secrets
+secrets.json
+*.pfx
+*.key

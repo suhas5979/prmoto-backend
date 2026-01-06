@@ -1,0 +1,138 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>netcoreapp3.1</TargetFramework>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <Compile Remove="Entities\Notification\**" />
+    <Compile Remove="Entities\Topup\**" />
+    <Compile Remove="Entities\Webhook\**" />
+    <Compile Remove="Request1\**" />
+    <Compile Remove="VirtualAccount\**" />
+    <EmbeddedResource Remove="Entities\Notification\**" />
+    <EmbeddedResource Remove="Entities\Topup\**" />
+    <EmbeddedResource Remove="Entities\Webhook\**" />
+    <EmbeddedResource Remove="Request1\**" />
+    <EmbeddedResource Remove="VirtualAccount\**" />
+    <None Remove="Entities\Notification\**" />
+    <None Remove="Entities\Topup\**" />
+    <None Remove="Entities\Webhook\**" />
+    <None Remove="Request1\**" />
+    <None Remove="VirtualAccount\**" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <Compile Remove="DbModel\SP_AddUpdateCustomerProduct.cs" />
+    <Compile Remove="DbModel\SP_ApprovedTopUp.cs" />
+    <Compile Remove="DbModel\SP_BeneficiaryActivationDeactivation.cs" />
+    <Compile Remove="DbModel\SP_BeneficiaryDetails.cs" />
+    <Compile Remove="DbModel\SP_CheckDMTWalletfundTransfer.cs" />
+    <Compile Remove="DbModel\SP_CheckValidate.cs" />
+    <Compile Remove="DbModel\SP_CustomerOTP.cs" />
+    <Compile Remove="DbModel\SP_GetAgents.cs" />
+    <Compile Remove="DbModel\SP_GetBeneficiary.cs" />
+    <Compile Remove="DbModel\SP_GetCustomerParamsCount.cs" />
+    <Compile Remove="DbModel\SP_GetCustomers.cs" />
+    <Compile Remove="DbModel\SP_GetMobCustomer.cs" />
+    <Compile Remove="DbModel\SP_GetTopupInfo.cs" />
+    <Compile Remove="DbModel\SP_GetTransactionID.cs" />
+    <Compile Remove="DbModel\SP_GetTransactionIDWithorderId.cs" />
+    <Compile Remove="DbModel\SP_GetUserWebhook.cs" />
+    <Compile Remove="DbModel\SP_GetWebhook.cs" />
+    <Compile Remove="DbModel\SP_InsertAgent.cs" />
+    <Compile Remove="DbModel\SP_InsertBeneficiary.cs" />
+    <Compile Remove="DbModel\SP_InsertBeneficiaryotp.cs" />
+    <Compile Remove="DbModel\SP_InsertBillPayment.cs" />
+    <Compile Remove="DbModel\SP_InsertCustomer.cs" />
+    <Compile Remove="DbModel\SP_InsertFundTransfer.cs" />
+    <Compile Remove="DbModel\SP_InsertNotify.cs" />
+    <Compile Remove="DbModel\SP_InsertTempAgent.cs" />
+    <Compile Remove="DbModel\SP_InsertTopUp.cs" />
+    <Compile Remove="DbModel\SP_InsertUpdateAllMDM.cs" />
+    <Compile Remove="DbModel\SP_InsertValidate.cs" />
+    <Compile Remove="DbModel\SP_InsertVirtualAccount.cs" />
+    <Compile Remove="DbModel\sp_InsertVirtualPayments.cs" />
+    <Compile Remove="DbModel\SP_InsertWebhook.cs" />
+    <Compile Remove="DbModel\SP_UpdateAgent.cs" />
+    <Compile Remove="DbModel\SP_UpdateAgentEkyc.cs" />
+    <Compile Remove="DbModel\SP_UpdateBillPayment.cs" />
+    <Compile Remove="DbModel\SP_UpdateCustomerEkyc.cs" />
+    <Compile Remove="DbModel\SP_UpdateCustomerKYC.cs" />
+    <Compile Remove="DbModel\SP_UpdateWebhook.cs" />
+    <Compile Remove="DbModel\SP_ValidateCustomerOTP.cs" />
+    <Compile Remove="Request\AadhaarBiometricKYCRequest.cs" />
+    <Compile Remove="Request\AddCustomerProduct.cs" />
+    <Compile Remove="Request\AgentInfoRequest.cs" />
+    <Compile Remove="Request\BeneficiaryActivationRequest.cs" />
+    <Compile Remove="Request\BeneficiaryDeactivationRequest.cs" />
+    <Compile Remove="Request\CreateAgentRequest.cs" />
+    <Compile Remove="Request\CreateBeneficiaryRequest.cs" />
+    <Compile Remove="Request\CreateCustomerOTPRequest.cs" />
+    <Compile Remove="Request\CreateCustomerRequest.cs" />
+    <Compile Remove="Request\CustomerInfoRequest.cs" />
+    <Compile Remove="Request\CustomerRequest.cs" />
+    <Compile Remove="Request\FetchBeneficiaryRequest.cs" />
+    <Compile Remove="Request\FundTransferRequest.cs" />
+    <Compile Remove="Request\GenerateBenAddOTPRequest.cs" />
+    <Compile Remove="Request\GenerateRefundOTPRequest.cs" />
+    <Compile Remove="Request\GetMobileNoRequest.cs" />
+    <Compile Remove="Request\RefundTransactionRequest.cs" />
+    <Compile Remove="Request\ReportAgentRequest.cs" />
+    <Compile Remove="Request\ReportBeneficiaryRequest.cs" />
+    <Compile Remove="Request\ReportCustomerRequest.cs" />
+    <Compile Remove="Request\SORCreateAgentRequest.cs" />
+    <Compile Remove="Request\SORCreateCustomerRequest.cs" />
+    <Compile Remove="Request\SORGetAadhaarWadhRequest.cs" />
+    <Compile Remove="Request\SORInitiateCustomerKYCRequest.cs" />
+    <Compile Remove="Request\SOROTPValidationRequest.cs" />
+    <Compile Remove="Request\SORTravelCardUserKycInitationRequest.cs" />
+    <Compile Remove="Request\TransactionHistoryRequest.cs" />
+    <Compile Remove="Request\TransactionStatusRequest.cs" />
+    <Compile Remove="Request\UpdateAgentRequest.cs" />
+    <Compile Remove="Request\UpdateCustomerKYCRequest.cs" />
+    <Compile Remove="Request\VirtualAccountRequest.cs" />
+    <Compile Remove="Response\AgentModel.cs" />
+    <Compile Remove="Response\Balance.cs" />
+    <Compile Remove="Response\BeneficiaryDetailModel.cs" />
+    <Compile Remove="Response\BeneficiaryModel.cs" />
+    <Compile Remove="Response\CustomerModel.cs" />
+    <Compile Remove="Response\CustomerOTPResponseProxy.cs" />
+    <Compile Remove="Response\CustomerProductModel.cs" />
+    <Compile Remove="Response\DMTResponse.cs" />
+    <Compile Remove="Response\EKYCResponseProxy.cs" />
+    <Compile Remove="Response\EncryptResponse.cs" />
+    <Compile Remove="Response\ErrorResponse.cs" />
+    <Compile Remove="Response\FlightsRes\FlightAdvanceResponse.cs" />
+    <Compile Remove="Response\FlightsRes\FlightMulticityResponse.cs" />
+    <Compile Remove="Response\FlightsRes\FlightReturnSearchResponse.cs" />
+    <Compile Remove="Response\FlightsRes\FlightSpecialReturnResponse.cs" />
+    <Compile Remove="Response\FundTransferModel.cs" />
+    <Compile Remove="Response\GenerateRefundOTPModel.cs" />
+    <Compile Remove="Response\GetMobileNoResponse.cs" />
+    <Compile Remove="Response\HashKeyResponse.cs" />
+    <Compile Remove="Response\ReportAgentResponse.cs" />
+    <Compile Remove="Response\ReportBeneficiaryResponse.cs" />
+    <Compile Remove="Response\ReportCustomerResponse.cs" />
+    <Compile Remove="Response\ResponseProxy.cs" />
+    <Compile Remove="Response\SORResponse.cs" />
+    <Compile Remove="Response\TransactionHistoryModel.cs" />
+    <Compile Remove="Response\TransactionModel.cs" />
+    <Compile Remove="Response\TransactionStatusModel.cs" />
+    <Compile Remove="Response\VirtualAccountResponse.cs" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <PackageReference Include="ExcelDataReader" Version="3.7.0" />
+    <PackageReference Include="ExcelDataReader.DataSet" Version="3.7.0" />
+    <PackageReference Include="Microsoft.AspNetCore.Identity" Version="2.2.0" />
+    <PackageReference Include="Microsoft.AspNetCore.Identity.EntityFrameworkCore" Version="3.1.10" />
+    <PackageReference Include="Microsoft.AspNetCore.WebSockets" Version="2.3.0" />
+    <PackageReference Include="Newtonsoft.Json" Version="13.0.1" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <Folder Include="Response\AEPS\" />
+  </ItemGroup>
+
+</Project>

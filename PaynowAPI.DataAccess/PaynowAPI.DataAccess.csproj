@@ -1,0 +1,57 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>netcoreapp3.1</TargetFramework>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <Compile Remove="DataAccess\Interfaces\**" />
+    <Compile Remove="DataAccess\Services\**" />
+    <EmbeddedResource Remove="DataAccess\Interfaces\**" />
+    <EmbeddedResource Remove="DataAccess\Services\**" />
+    <None Remove="DataAccess\Interfaces\**" />
+    <None Remove="DataAccess\Services\**" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <Compile Remove="DataAccess\DMTDbContext.cs" />
+    <Compile Remove="DataAccess\GenericRepository\GenericRepository.cs" />
+    <Compile Remove="DataAccess\GenericRepository\IGenericRepository.cs" />
+    <Compile Remove="DataAccess\UnitOfWorks\IUnitOfWork.cs" />
+    <Compile Remove="DataAccess\UnitOfWorks\UnitOfWork.cs" />
+    <Compile Remove="Migrations\20211108155017_fir.cs" />
+    <Compile Remove="Migrations\20211108155017_fir.Designer.cs" />
+    <Compile Remove="Migrations\20211109131930_chageName1.cs" />
+    <Compile Remove="Migrations\20211109131930_chageName1.Designer.cs" />
+    <Compile Remove="Migrations\20211109132840_ddd.cs" />
+    <Compile Remove="Migrations\20211109132840_ddd.Designer.cs" />
+    <Compile Remove="Migrations\20211109133047_dddhh.cs" />
+    <Compile Remove="Migrations\20211109133047_dddhh.Designer.cs" />
+    <Compile Remove="Migrations\ApplicationDbContextModelSnapshot.cs" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <PackageReference Include="ExcelDataReader" Version="3.7.0" />
+    <PackageReference Include="ExcelDataReader.DataSet" Version="3.7.0" />
+    <PackageReference Include="Microsoft.AspNetCore.Identity" Version="2.2.0" />
+    <PackageReference Include="Microsoft.AspNetCore.Identity.EntityFrameworkCore" Version="3.1.10" />
+    <PackageReference Include="Microsoft.AspNetCore.WebSockets" Version="2.3.0" />
+    <PackageReference Include="Microsoft.EntityFrameworkCore" Version="3.1.10" />
+    <PackageReference Include="Microsoft.EntityFrameworkCore.Tools" Version="3.1.10">
+      <PrivateAssets>all</PrivateAssets>
+      <IncludeAssets>runtime; build; native; contentfiles; analyzers; buildtransitive</IncludeAssets>
+    </PackageReference>
+    <PackageReference Include="MySql.Data.EntityFrameworkCore" Version="8.0.22" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\PaynowAPI.Objects\PaynowAPI.Objects.csproj" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <Folder Include="DataAccess\GenericRepository\" />
+    <Folder Include="DataAccess\UnitOfWorks\" />
+    <Folder Include="Migrations\DMTDb\" />
+  </ItemGroup>
+
+</Project>

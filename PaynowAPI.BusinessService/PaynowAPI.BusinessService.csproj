@@ -1,0 +1,74 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>netcoreapp3.1</TargetFramework>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <Compile Remove="Interfaces\BBPS\**" />
+    <Compile Remove="Interfaces\EKYC\**" />
+    <Compile Remove="Interfaces\Report\**" />
+    <Compile Remove="Interfaces\SightSeen\**" />
+    <Compile Remove="Interfaces\VirtualAccount\**" />
+    <Compile Remove="Interfaces\Webhook\**" />
+    <Compile Remove="Services\BBPS\**" />
+    <Compile Remove="Services\EKYC\**" />
+    <Compile Remove="Services\Report\**" />
+    <Compile Remove="Services\SightSeen\**" />
+    <Compile Remove="Services\VirtualAccount\**" />
+    <Compile Remove="Services\Webhook\**" />
+    <EmbeddedResource Remove="Interfaces\BBPS\**" />
+    <EmbeddedResource Remove="Interfaces\EKYC\**" />
+    <EmbeddedResource Remove="Interfaces\Report\**" />
+    <EmbeddedResource Remove="Interfaces\SightSeen\**" />
+    <EmbeddedResource Remove="Interfaces\VirtualAccount\**" />
+    <EmbeddedResource Remove="Interfaces\Webhook\**" />
+    <EmbeddedResource Remove="Services\BBPS\**" />
+    <EmbeddedResource Remove="Services\EKYC\**" />
+    <EmbeddedResource Remove="Services\Report\**" />
+    <EmbeddedResource Remove="Services\SightSeen\**" />
+    <EmbeddedResource Remove="Services\VirtualAccount\**" />
+    <EmbeddedResource Remove="Services\Webhook\**" />
+    <None Remove="Interfaces\BBPS\**" />
+    <None Remove="Interfaces\EKYC\**" />
+    <None Remove="Interfaces\Report\**" />
+    <None Remove="Interfaces\SightSeen\**" />
+    <None Remove="Interfaces\VirtualAccount\**" />
+    <None Remove="Interfaces\Webhook\**" />
+    <None Remove="Services\BBPS\**" />
+    <None Remove="Services\EKYC\**" />
+    <None Remove="Services\Report\**" />
+    <None Remove="Services\SightSeen\**" />
+    <None Remove="Services\VirtualAccount\**" />
+    <None Remove="Services\Webhook\**" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <Compile Remove="Interfaces\IEmployee.cs" />
+    <Compile Remove="Interfaces\IPaynowConfigManager.cs" />
+    <Compile Remove="Services\EmployeeServices.cs" />
+    <Compile Remove="Services\PaynowConfigManagerServices.cs" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <PackageReference Include="AutoMapper" Version="10.1.1" />
+    <PackageReference Include="ExcelDataReader" Version="3.7.0" />
+    <PackageReference Include="ExcelDataReader.DataSet" Version="3.7.0" />
+    <PackageReference Include="Microsoft.AspNetCore.WebSockets" Version="2.3.0" />
+    <PackageReference Include="Microsoft.Extensions.Configuration" Version="5.0.0" />
+    <PackageReference Include="Microsoft.Extensions.Configuration.Abstractions" Version="5.0.0" />
+    <PackageReference Include="Newtonsoft.Json" Version="13.0.1" />
+    <PackageReference Include="System.IdentityModel.Tokens.Jwt" Version="6.14.0" />
+	<FrameworkReference Include="Microsoft.AspNetCore.App" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\PaynowAPI.DataAccess\PaynowAPI.DataAccess.csproj" />
+    <ProjectReference Include="..\PaynowAPI.Objects\PaynowAPI.Objects.csproj" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <Folder Include="Interfaces\NewFolder\" />
+  </ItemGroup>
+
+</Project>
